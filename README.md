@@ -5,7 +5,7 @@ A Power BI project-controls dashboard built on public data from the NYC School C
 **Tools:** Power BI (Power Query, DAX), NYC Open Data
 **Data:** [SCA Capital Project Schedules and Budgets](https://data.cityofnewyork.us/d/2xh6-psuq), as of Nov 5, 2026
 
-![Portfolio Overview](images/portfolio_overview.png)
+![Portfolio Overview](portfolio_overview.png)
 
 ## Key findings
 - **Portfolio:** $17.99B in tracked phase budgets is forecast to finish **$875M (4.9%) under budget** overall, but **$305M of forecast overruns sit in phases still in progress**, $297M of it in the SCA CIP program.
@@ -21,8 +21,8 @@ A Power BI project-controls dashboard built on public data from the NYC School C
 | Risk Register | Which phases are both late and over budget, and what should the PMO do about each? |
 | Phase Detail | Row-level detail for every phase |
 
-![Schedule Performance](images/schedule_performance.png)
-![Risk Register](images/risk_register.png)
+![Schedule Performance](schedule_performance.png)
+![Risk Register](risk_register.png)
 
 ## Method
 
@@ -51,6 +51,6 @@ The dataset has no percent-complete field, so true earned-value metrics (CPI/SPI
 - **To verify with the source:** K134 Demolition shows a 773% forecast overrun, and some in-progress phases are 4,000+ days (10+ years) past their planned end, likely records never closed out.
 
 ## Files
-- `NYC_SCA_Capital_Program_Dashboard.pbix`: the Power BI report
-- `CapitalProgramTheme.json`: report theme
-- `images/`: page screenshots
+- `dashboard.pbix`: the Power BI report
+- `Capital_Project_Schedules_and_Budgets_20261203.csv`: source data downloaded from NYC Open Data
+- `*.png`: page screenshots
